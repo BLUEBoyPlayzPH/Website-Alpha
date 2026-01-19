@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <nav>
+      <hr />
+      <ul class="sidebar">
+        <li onclick="hideSidebar()">
+          <a>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="24px"
+              viewBox="0 -960 960 960"
+              width="24px"
+              fill="#e3e3e3"
+            >
+              <path
+                d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"
+              />
+            </svg>
+          </a>
+        </li>
+        <li><a>Home</a></li>
+        <li><a>About</a></li>
+        <li><a>Lessons</a></li>
+        <li><a>Contact</a></li>
+      </ul>
+      <ul>
+        <li class="logo"><a href="/1index.html">INSERT NAME HERE</a></li>
+        <li class="hideOnMobile"><a>Home</a></li>
+        <li class="hideOnMobile"><a>About</a></li>
+        <li class="hideOnMobile"><a>Lessons</a></li>
+        <li class="hideOnMobile"><a>Contact</a></li>
+        <li class="menu-button" onclick="showSidebar()">
+          <a>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="24px"
+              viewBox="0 -960 960 960"
+              width="24px"
+              fill="#e3e3e3"
+            >
+              <path
+                d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"
+              />
+            </svg>
+          </a>
+        </li>
+      </ul>
+      <hr />
+    </nav>
+    <div class="headline">
+      <div class="bg-image"></div>
+      <div class="headline-text"></div>
+    </div>
+    <div class="article"></div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
